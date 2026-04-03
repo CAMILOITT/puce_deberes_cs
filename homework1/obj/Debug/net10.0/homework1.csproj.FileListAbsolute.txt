@@ -1,0 +1,14 @@
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.GeneratedMSBuildEditorConfig.editorconfig
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.AssemblyInfoInputs.cache
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.AssemblyInfo.cs
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.csproj.CoreCompileInputs.cache
+/home/camiloitt/puce/program2/homework/homework1/bin/Debug/net10.0/homework1
+/home/camiloitt/puce/program2/homework/homework1/bin/Debug/net10.0/homework1.deps.json
+/home/camiloitt/puce/program2/homework/homework1/bin/Debug/net10.0/homework1.runtimeconfig.json
+/home/camiloitt/puce/program2/homework/homework1/bin/Debug/net10.0/homework1.dll
+/home/camiloitt/puce/program2/homework/homework1/bin/Debug/net10.0/homework1.pdb
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.dll
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/refint/homework1.dll
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.pdb
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/homework1.genruntimeconfig.cache
+/home/camiloitt/puce/program2/homework/homework1/obj/Debug/net10.0/ref/homework1.dll
